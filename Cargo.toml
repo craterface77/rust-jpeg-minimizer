@@ -1,0 +1,18 @@
+[package]
+name = "rust-jpeg-minimizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.57", features = ["derive"] }
+anyhow = "1.0.101"
+image = "0.25.9"
+tokio = { version = "1.49.0", features = ["full"] }
+reqwest = "0.13.2"
+bytes = "1.11.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+serde = { version = "1.0.228", features = ["derive"] }
+config = "0.15.19"
+
+
